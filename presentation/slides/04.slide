@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>01 · 数据集说明</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>BirdLab200 数据与合规红线</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 148, left: 60, width: 1160, flexDirection: 'row', gap: 20 }}>
+    {[
+      { num: '200', unit: '类', desc: '鸟类类别，编号 0–199' },
+      { num: '2,467', unit: '张', desc: '原始训练图像' },
+      { num: '1,600', unit: '张', desc: '测试图像，每类 8 张' },
+    ].map(k => (
+      <Box key={k.num} style={{ flex: 1, height: 120, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 16, flexDirection: 'column', justifyContent: 'center' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 8 }}>
+          <Text style={{ fontSize: 46, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1 }}>{k.num}</Text>
+          <Text style={{ fontSize: 18, color: '#4A5568', paddingBottom: 4 }}>{k.unit}</Text>
+        </Box>
+        <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 6 }}>{k.desc}</Text>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 288, left: 60, width: 560, height: 280, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column', gap: 10 }}>
+    <Text style={{ fontSize: 21, color: '#1A2230', fontWeight: 'bold' }}>目录结构</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>• images/ 图像 · labels.csv 路径与标签{'\n'}• classes.json 类别对应（id / name）{'\n'}• optional/ 二值 Mask 与单类 bird 检测框{'\n'}• 数据改编自 CUB-200-2011 教学子集</Text>
+    <Text style={{ fontSize: 15, color: '#6B7688', lineHeight: 1.5, marginTop: 'auto' }}>optional 非必用输入；mask/box 语法与尺寸均已校验通过</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 288, left: 640, width: 580, height: 280, background: '#FDF2F2', border: '2px solid #D9534F', borderRadius: 10, padding: 20, flexDirection: 'column', gap: 10 }}>
+    <Text style={{ fontSize: 21, color: '#D9534F', fontWeight: 'bold' }}>红线：测试集不可参与训练</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>• 测试标签与可选标注仅用于最终评估{'\n'}• 不得参与训练、参数选择、early-stop 或推理输入{'\n'}• 验证集自行从训练集划分并保存清单{'\n'}• 所有对比实验复用同一份划分</Text>
+    <Text style={{ fontSize: 15, color: '#D9534F', fontWeight: 'bold', marginTop: 'auto' }}>工程实现：仅 final_eval.py 读取测试标签</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 588, left: 60, width: 1160, height: 46, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：先明确数据边界与红线，再进入建模——避免测试集泄漏是结果可信的前提</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 10, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 10, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>04 / 20</Text>
+</Slide>

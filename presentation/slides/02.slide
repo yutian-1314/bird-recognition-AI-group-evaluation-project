@@ -1,0 +1,30 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 420, height: 720, background: '#0E3F8C' }}>
+    <Box style={{ position: 'absolute', top: 96, left: 56, flexDirection: 'column', gap: 18 }}>
+      <Box style={{ width: 48, height: 5, background: '#FFC107', marginBottom: 8 }} />
+      <Text style={{ fontSize: 52, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.1 }}>目录</Text>
+      <Text style={{ fontSize: 17, color: '#9FC0EE', letterSpacing: 2 }}>CONTENTS</Text>
+    </Box>
+    <Text style={{ position: 'absolute', bottom: 56, left: 56, fontSize: 15, color: '#9FC0EE', lineHeight: 1.6 }}>
+      按考核标准顺序展开{'\n'}基础 70 分 + 开放拓展 30 分
+    </Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 62, left: 480, width: 740, flexDirection: 'column', gap: 10 }}>
+    {[
+      { no: '01', title: '项目背景与数据集', desc: '任务目标、200 类鸟类数据、合规红线' },
+      { no: '02', title: '数据分析与处理 · 20 分', desc: '数据审计、清洗、固定分组分层划分' },
+      { no: '03', title: '分类模型与实验 · 30 分', desc: '双架构 Baseline、3 种子、协议纠错' },
+      { no: '04', title: '训练日志 · 10 分', desc: '完整日志、曲线、最佳权重' },
+      { no: '05', title: '代码复现与整理 · 5 分', desc: '源码、环境、README、一键复现' },
+      { no: '06', title: '预注册与开放拓展 · 30 分', desc: '预注册设计、分布诊断、剪枝三因素消融' },
+    ].map(item => (
+      <Box key={item.no} style={{ flexDirection: 'row', alignItems: 'center', gap: 20, padding: 14, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 8, height: 92 }}>
+        <Text style={{ fontSize: 34, color: '#1E4FA8', fontWeight: 'bold', width: 62 }}>{item.no}</Text>
+        <Box style={{ flexDirection: 'column', gap: 6, flex: 1 }}>
+          <Text style={{ fontSize: 21, color: '#1A2230', fontWeight: 'bold' }}>{item.title}</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568', lineHeight: 1.35 }}>{item.desc}</Text>
+        </Box>
+      </Box>
+    ))}
+  </Box>
+</Slide>

@@ -1,0 +1,21 @@
+<Slide style={{ width: 1280, height: 720, background: '#0E3F8C', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#FFC107' }} />
+  <Box style={{ position: 'absolute', top: 96, left: 72, width: 52, height: 5, background: '#FFC107' }} />
+  <Box style={{ position: 'absolute', top: 130, left: 72, width: 1136, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 20, color: '#9FC0EE', letterSpacing: 3, marginBottom: 22 }}>项目制纳新考核 · CV 方向完整汇报</Text>
+    <Text style={{ fontSize: 60, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.2, marginBottom: 18 }}>野外鸟类识别与</Text>
+    <Text style={{ fontSize: 60, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.2, marginBottom: 26 }}>跨架构轻量化剪枝研究</Text>
+    <Text style={{ fontSize: 22, color: '#C7DBF5', lineHeight: 1.5, marginBottom: 8 }}>Fine-grained Bird Classification & Cross-architecture Pruning Study</Text>
+    <Text style={{ fontSize: 18, color: '#9FC0EE', lineHeight: 1.5 }}>基础分类 70 分 · 开放拓展 30 分 · 预注册实验设计</Text>
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 0, left: 0, width: 1280, height: 92, background: '#0A316F', flexDirection: 'row', alignItems: 'center', paddingLeft: 72, paddingRight: 72, justifyContent: 'space-between' }}>
+    <Box style={{ flexDirection: 'column', gap: 6 }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>汇报人：冯天浴</Text>
+      <Text style={{ fontSize: 15, color: '#9FC0EE' }}>AI 组</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: 6, alignItems: 'flex-end' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>2026.12</Text>
+      <Text style={{ fontSize: 15, color: '#9FC0EE' }}>完整项目汇报</Text>
+    </Box>
+  </Box>
+</Slide>

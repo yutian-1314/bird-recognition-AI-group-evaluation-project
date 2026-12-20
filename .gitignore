@@ -1,0 +1,18 @@
+# data and local environments
+data/
+.smoke_data/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# generated heavy artifacts
+ckpt/*
+!ckpt/.gitkeep
+logs/*
+!logs/.gitkeep
+results/smoke_*
+
+# OS
+.DS_Store
+Thumbs.db

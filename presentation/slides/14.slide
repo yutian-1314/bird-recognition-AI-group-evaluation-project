@@ -1,0 +1,43 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>07 · 开放拓展 A</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>验证集分布诊断：划分方式影响结论</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 146, left: 60, width: 1160, height: 46, background: '#F0F5FC', borderRadius: 6, justifyContent: 'center', paddingLeft: 20 }}>
+    <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>动机：train 长尾、test 每类 8 张均衡，验证集来自长尾——它会系统性误导评估吗？</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 210, left: 60, width: 660, height: 370, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 10, padding: 16 }}>
+    <Text style={{ fontSize: 19, color: '#1A2230', fontWeight: 'bold', marginBottom: 6 }}>6 个 checkpoint：长尾 vs 均衡验证集</Text>
+    <Chart
+      style={{ height: 310 }}
+      chartType='barChart'
+      grouping='clustered'
+      legendColor='#4A5568'
+      axisColor='#6B7688'
+      colors={['#1E4FA8', '#3D7BD9']}
+      data={[
+        ['配置', '长尾', '均衡'],
+        ['R18 s42', 0.5514, 0.4200], ['R18 s1', 0.5453, 0.4100], ['R18 s2', 0.5576, 0.4300],
+        ['ViT s42', 0.6893, 0.5750], ['ViT s1', 0.6667, 0.5250], ['ViT s2', 0.6852, 0.5800],
+      ]}
+    />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 210, left: 740, width: 480, height: 370, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column', gap: 14 }}>
+    <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold' }}>方法与结论</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>从验证集每类随机取 1 张构成均衡子集（200 张），同一 checkpoint 重评。不改训练、不读测试标签。</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>均衡化后 Acc 一致下降 <span style={{ fontWeight: 'bold', color: '#D9534F' }}>10–14pp</span>，方向在 6 个 checkpoint 全部一致。</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>解释 test 52% 与 val 68.9% 的落差：测试均衡、验证长尾，二者不可比。</Text>
+    <Box style={{ marginTop: 'auto', padding: 12, background: '#FFFFFF', borderRadius: 6, borderLeft: '4px solid #1E4FA8' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.5 }}>应同时报告 Acc 与 Macro-F1，长尾验证集需谨慎解读</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 596, left: 60, width: 1160, height: 46, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：验证集划分方式本身影响模型选择与结论，是小样本长尾任务的关键方法学问题</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 8, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 8, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>14 / 20</Text>
+</Slide>

@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>05 · 代码复现与整理（5 分）</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>完整工程与一键复现</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 148, left: 60, width: 560, height: 350, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column', gap: 10 }}>
+    <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 6 }}>工程结构</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.7, fontFamily: 'Arial' }}>
+      configs/ 超参配置{'\n'}src/ 数据、模型、训练、评估、剪枝{'\n'}splits/ 固定划分清单{'\n'}logs/ 训练日志与曲线{'\n'}results/ 审计与实验报告{'\n'}tests/ 护栏测试{'\n'}README / requirements / environment{'\n'}run_all.sh / run_all.ps1
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 148, left: 640, width: 580, height: 350, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column', gap: 12 }}>
+    <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 6 }}>复现保障</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>• requirements.txt / environment.yml 锁定依赖{'\n'}• 固定种子、记录版本与划分哈希{'\n'}• --smoke 模式小子集验证全流程{'\n'}• 一键脚本覆盖审计→划分→训练→评估{'\n'}• 数据集不入 Git，权重用 LFS/Release</Text>
+    <Box style={{ marginTop: 'auto', padding: 12, background: '#F0F5FC', borderRadius: 6, borderLeft: '4px solid #1E4FA8' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.5 }}>4 项护栏测试全过：测试标签隔离、划分可复现、分组无泄漏、日志字段完整</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 518, left: 60, width: 1160, height: 60, background: '#FDF2F2', border: '1px solid #D9534F', borderRadius: 8, padding: 14, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>合规：所有开源工具、预训练权重、AI 辅助来源均在 README 与代码注释中标注；未使用 CUB 专用模型。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 596, left: 60, width: 1160, height: 46, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：完整源码 + 环境 + 说明 + 测试，提交结果可由他人复现</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 8, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 8, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>12 / 20</Text>
+</Slide>

@@ -1,0 +1,35 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>01 · 项目背景与目标</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>野外鸟类识别：细粒度、小样本、长尾</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 150, left: 60, width: 1160, height: 222, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 24, flexDirection: 'column', gap: 12 }}>
+    <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold' }}>任务背景</Text>
+    <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.6 }}>
+      野外鸟类识别需要区分外观相近的物种，同时受到背景、光照和目标大小的影响。本项目要求基于给定图像完成鸟类分类模型训练与评估，并围绕发现的问题开展进一步探索。
+    </Text>
+    <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.6 }}>
+      基础任务统一为图像分类；自选研究方向与实现方式不限。评分强调"理解数据处理、模型训练、结果分析的完整流程，并说明选择及其效果"。
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 372, left: 60, width: 1160, flexDirection: 'row', gap: 20 }}>
+    <Box style={{ flex: 1, height: 190, background: '#FFFFFF', border: '2px solid #1E4FA8', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 23, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 12 }}>基础任务 · 70 分</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>数据分析与处理 20 · 分类模型与实验 30 · 训练日志 10 · 代码复现 5 · 源码解释 5</Text>
+      <Text style={{ fontSize: 15, color: '#6B7688', marginTop: 'auto' }}>统一报告 Accuracy，重点考察流程完整与理解深度</Text>
+    </Box>
+    <Box style={{ flex: 1, height: 190, background: '#FFFFFF', border: '2px solid #3D7BD9', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 23, color: '#3D7BD9', fontWeight: 'bold', marginBottom: 12 }}>开放拓展 · 30 分</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.55 }}>自主选择研究方向，说明动机、方法与结果，结合实际成果与答辩评定。可多模型对比、调优、多任务、架构创新等。</Text>
+      <Text style={{ fontSize: 15, color: '#6B7688', marginTop: 'auto' }}>本项目完成两项：分布诊断 + 剪枝三因素消融</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 584, left: 60, width: 1160, height: 50, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>项目定位：把已有剪枝方法框架迁移到细粒度小样本场景，验证结论的可迁移性</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 10, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 10, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>03 / 20</Text>
+</Slide>

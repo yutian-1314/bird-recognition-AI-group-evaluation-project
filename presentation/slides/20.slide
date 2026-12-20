@@ -1,0 +1,20 @@
+<Slide style={{ width: 1280, height: 720, background: '#0E3F8C', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#FFC107' }} />
+  <Box style={{ position: 'absolute', top: 118, left: 72, width: 1136, flexDirection: 'column', gap: 22 }}>
+    <Text style={{ fontSize: 18, color: '#9FC0EE', letterSpacing: 3 }}>CONCLUSION</Text>
+    <Text style={{ fontSize: 46, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.35 }}>从数据前提到协议纠错，从分类基线到剪枝消融</Text>
+    <Text style={{ fontSize: 46, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.35 }}>每一步结论都有证据支撑</Text>
+    <Box style={{ width: 52, height: 5, background: '#FFC107', marginTop: 6 }} />
+    <Text style={{ fontSize: 20, color: '#C7DBF5', lineHeight: 1.6, marginTop: 8 }}>
+      完整源码、环境依赖、固定划分、训练日志、最佳权重、推理脚本与实验报告均已整理，
+      {'\n'}可上传 GitHub 供复现。
+    </Text>
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 0, left: 0, width: 1280, height: 96, background: '#0A316F', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: 72, paddingRight: 72 }}>
+    <Text style={{ fontSize: 22, color: '#FFFFFF', fontWeight: 'bold' }}>感谢各位老师与同学</Text>
+    <Box style={{ flexDirection: 'column', gap: 4, alignItems: 'flex-end' }}>
+      <Text style={{ fontSize: 16, color: '#9FC0EE' }}>汇报人：冯天浴 · AI 组</Text>
+      <Text style={{ fontSize: 15, color: '#9FC0EE' }}>2026.12</Text>
+    </Box>
+  </Box>
+</Slide>

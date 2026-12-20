@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>08 · 提交与说明</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>完整交付物清单</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 148, left: 60, width: 1160, height: 420, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 24, flexDirection: 'column', gap: 14 }}>
+    <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold' }}>按考核要求逐项落实</Text>
+    <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.9 }}>
+      · 完整源码 + 环境依赖 + README 运行说明{'\n'}
+      · 数据处理记录 + 验证集划分清单{'\n'}
+      · 实验配置 + 原始训练日志 + 损失/准确率曲线{'\n'}
+      · 最佳模型权重 + 推理脚本 + 预测结果 predictions.csv{'\n'}
+      · 简要实验报告 + 预注册 + 假设判定 + 局限说明{'\n'}
+      · 两项开放拓展的完整实验记录与图表
+    </Text>
+    <Box style={{ marginTop: 'auto', padding: 14, background: '#FFFFFF', borderRadius: 6, borderLeft: '4px solid #1E4FA8' }}>
+      <Text style={{ fontSize: 16, color: '#1E4FA8', fontWeight: 'bold', lineHeight: 1.5 }}>工程包上传 GitHub，数据集不入仓库，权重用 LFS / Release 分发，确保他人可复现。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 588, left: 60, width: 1160, height: 48, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：提交内容覆盖考核全部条目，可核验、可复现、可解释</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 8, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 8, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>18 / 20</Text>
+</Slide>

@@ -1,0 +1,22 @@
+{
+  "checkpoint": "ckpt/vit_tiny_seed42_best.pt",
+  "arch": "vit_tiny",
+  "seed": 42,
+  "val_total": 486,
+  "val_class_min": 1,
+  "val_class_max": 6,
+  "val_class_median": 2,
+  "timestamp": "2026-12-20T16:39:09+08:00",
+  "longtail_val": {
+    "acc": 0.6893004179000854,
+    "macro_f1": 0.5462603785103785,
+    "n": 486
+  },
+  "balanced_val": {
+    "acc": 0.574999988079071,
+    "macro_f1": 0.49999999999999994,
+    "n": 200
+  },
+  "delta_acc": -0.1143004298210144,
+  "delta_macro_f1": -0.04626037851037851
+}

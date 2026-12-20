@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>07 · 开放拓展 B</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>剪枝三因素：正交拆解与控制变量</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 146, left: 60, width: 1160, height: 46, background: '#F0F5FC', borderRadius: 6, justifyContent: 'center', paddingLeft: 20 }}>
+    <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>框架：所有剪枝点从同一 dense checkpoint 出发，一次只改变一个维度</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 212, left: 60, width: 1160, flexDirection: 'row', gap: 20 }}>
+    <Box style={{ flex: 1, height: 300, background: '#F0F5FC', border: '2px solid #1E4FA8', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold' }}>因素 1</Text>
+      <Text style={{ fontSize: 25, color: '#1A2230', fontWeight: 'bold', marginTop: 8, marginBottom: 14 }}>显著性度量</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>• Magnitude：权重绝对值{'\n'}• Taylor：权重与梯度乘积{'\n'}• Random：随机对照</Text>
+      <Text style={{ fontSize: 15, color: '#6B7688', marginTop: 'auto', lineHeight: 1.45 }}>Taylor 用训练集校准，不触碰验证/测试</Text>
+    </Box>
+    <Box style={{ flex: 1, height: 300, background: '#F0F5FC', border: '2px solid #3D7BD9', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#3D7BD9', fontWeight: 'bold' }}>因素 2</Text>
+      <Text style={{ fontSize: 25, color: '#1A2230', fontWeight: 'bold', marginTop: 8, marginBottom: 14 }}>跨层预算分配</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>• Global：全网络统一阈值{'\n'}• Per-layer：每层独立达到稀疏度</Text>
+      <Text style={{ fontSize: 15, color: '#6B7688', marginTop: 'auto', lineHeight: 1.45 }}>稀疏度 50/70/90%，分类头不剪</Text>
+    </Box>
+    <Box style={{ flex: 1, height: 300, background: '#F0F5FC', border: '2px solid #D9534F', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#D9534F', fontWeight: 'bold' }}>因素 3</Text>
+      <Text style={{ fontSize: 25, color: '#1A2230', fontWeight: 'bold', marginTop: 8, marginBottom: 14 }}>剪后处理</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>• One-shot：剪后直接评测{'\n'}• Fine-tune：5 epoch 恢复训练</Text>
+      <Text style={{ fontSize: 15, color: '#6B7688', marginTop: 'auto', lineHeight: 1.45 }}>Mask 每 step 重施，梯度被屏蔽</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 534, left: 60, width: 1160, height: 44, background: '#1E4FA8', borderRadius: 8, paddingLeft: 20, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 17, color: '#FFFFFF', fontWeight: 'bold' }}>工程保证：实际稀疏度与目标误差 0.0000（H6 命中）；18 个 one-shot + 8 个 fine-tune 配置独立保存</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 594, left: 60, width: 1160, height: 46, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 8, paddingLeft: 20, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>边界：非结构化剪枝研究稀疏模式，不保证真实推理加速；实际加速需 N:M / 通道剪枝或稀疏算子。</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 8, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 8, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>15 / 20</Text>
+</Slide>

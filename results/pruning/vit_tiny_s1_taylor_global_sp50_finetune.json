@@ -1,0 +1,52 @@
+{
+  "arch": "vit_tiny",
+  "seed": 1,
+  "dense_ckpt": "ckpt/vit_tiny_seed1_best.pt",
+  "metric": "taylor",
+  "allocation": "global",
+  "sparsity_target": 0.5,
+  "sparsity_actual": 0.5,
+  "recovery": "finetune",
+  "n_prunable": 1954944,
+  "dense_val": {
+    "acc": 0.6666666865348816,
+    "macro_f1": 0.49453417415917417
+  },
+  "oneshot_val": {
+    "acc": 0.5041152238845825,
+    "macro_f1": 0.37862043607733264
+  },
+  "split_hashes": {
+    "train.csv": "2cf7c27fe1992f38a0114f8f67dc86d7e6466b8b1ccdfd1a754b226338efef62",
+    "val.csv": "a1eb4e269f3ae929a87cb02df84da2bddaa5b6181ebb070ce80c2063bf902eaa",
+    "test.csv": "c3bbb39de174e956fe34f2c7ab7b13b306d861980cf28a7e0a516cf6a5828d2e"
+  },
+  "timestamp": "2026-12-20T17:42:44+08:00",
+  "finetune_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2352672823945326
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.08291455977319542
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08045350194667152
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.06783172300086406
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0634967094578284
+    }
+  ],
+  "recovered_val": {
+    "acc": 0.6234567761421204,
+    "macro_f1": 0.45831877844377844
+  },
+  "finetune_epochs": 5
+}

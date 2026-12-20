@@ -1,0 +1,7 @@
+{
+  "acc": 0.5199999809265137,
+  "macro_f1": 0.49665878107628786,
+  "checkpoint": "ckpt/vit_tiny_seed42_best.pt",
+  "timestamp": "2026-12-20T16:21:21+08:00",
+  "with_labels": true
+}

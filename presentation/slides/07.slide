@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>预注册 · 实验设计</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>先冻结协议，再看结果</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 148, left: 60, width: 1160, height: 58, background: '#F0F5FC', borderRadius: 6, justifyContent: 'center', paddingLeft: 20 }}>
+    <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>预注册时间 2026-12-19，早于新增种子与拓展实验；目的：避免事后选择口径</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 224, left: 60, width: 1160, height: 350, flexDirection: 'row', gap: 20 }}>
+    <Box style={{ flex: 1, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column', gap: 12 }}>
+      <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold' }}>研究问题</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>1. 预训练 CNN 与 Transformer 在鸟类数据上的表现与稳定性？{'\n'}2. 剪枝三因素各贡献多大？{'\n'}3. 分配策略优势是否随架构变化？{'\n'}4. 高稀疏度是否存在容量墙？</Text>
+      <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold', marginTop: 8 }}>主要指标</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>Validation / Test Accuracy；Macro-F1 为诊断；测试仅最终评估一次</Text>
+    </Box>
+    <Box style={{ flex: 1, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column', gap: 12 }}>
+      <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold' }}>训练协议（冻结）</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>224×224 ImageNet 归一化；AdamW，backbone 1e-4 / head 1e-3；warmup 5% + cosine；30 epochs；种子 42/1/2；同划分同协议。</Text>
+      <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold', marginTop: 8 }}>排除与失败标准</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>划分哈希不一致、训练读测试标签、分类头被剪、稀疏度误差 &gt;1%，均作废；种子方向冲突则结论降级为探索性。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 594, left: 60, width: 1160, height: 48, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：协议前提先于算法结论，这是本项目贯穿始终的方法论</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 10, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 10, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>07 / 20</Text>
+</Slide>

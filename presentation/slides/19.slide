@@ -1,0 +1,39 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>总结 · 科研方法</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>把科研能力落到工程里</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 148, left: 60, width: 1160, height: 46, background: '#F0F5FC', borderRadius: 6, justifyContent: 'center', paddingLeft: 20 }}>
+    <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>每项方法都有本项目的具体证据，不是空泛的能力自评</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 214, left: 60, width: 1160, height: 390, flexDirection: 'column', gap: 18 }}>
+    <Box style={{ flexDirection: 'row', gap: 20, flex: 1 }}>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 23, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 10 }}>01 · 预注册与协议优先</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>实验前冻结 H1–H6 与判定标准；发现 LR、Macro-F1 两个协议 bug 后废弃错误结果，先验证前提再解读结论。</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 23, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 10 }}>02 · 控制变量与分组隔离</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>剪枝三因素正交拆解，从同一 dense 出发；重复图片按组隔离，训练/验证无泄漏；3 种子复核稳定性。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 20, flex: 1 }}>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 23, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 10 }}>03 · 机理诊断而非只报数字</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>不只比较 Accuracy，还诊断层密度、剪空输出行、分布差异；解释"即时占优、恢复反转"与 test/val 落差。</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+        <Text style={{ fontSize: 23, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 10 }}>04 · 诚实结论与边界</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>Taylor 稳定优于 Magnitude 就明确下结论；分配策略差异在噪声内就收住；局限与未验证项如实列出。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 620, left: 60, width: 1160, height: 44, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：能复现、能解释、能守住结论边界，是本项目最核心的工程与科研能力</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 6, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 6, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>19 / 20</Text>
+</Slide>

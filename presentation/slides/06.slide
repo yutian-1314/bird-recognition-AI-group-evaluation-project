@@ -1,0 +1,35 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>02 · 数据分析与处理（20 分）</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>清洗策略与固定划分</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 148, left: 60, width: 1160, flexDirection: 'row', gap: 20 }}>
+    <Box style={{ flex: 1, height: 260, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 12 }}>清洗规则（有依据）</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.65 }}>
+        • 同标签完全重复：保留一张{'\n'}• 标签冲突的重复组：整体隔离，不参与训练{'\n'}• 非 RGB 图像：统一转 RGB{'\n'}• 用 dHash 并查集把近似重复归组，防验证集泄漏{'\n'}• 全流程记录到 data_cleaning_manifest
+      </Text>
+    </Box>
+    <Box style={{ flex: 1, height: 260, background: '#FFFFFF', border: '2px solid #1E4FA8', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 21, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 12 }}>分组分层划分</Text>
+      <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.65 }}>
+        • 清洗后训练集 2,387 张{'\n'}• 按类别分层、按重复组划分 80/20{'\n'}• Train 1,901 / Val 486 / Test 1,600{'\n'}• 200 类在 train 和 val 均覆盖{'\n'}• Train/Val 分组重叠 = 0
+      </Text>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', marginTop: 'auto' }}>清单固定保存，所有实验复用</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 428, left: 60, width: 1160, height: 148, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 10, padding: 18, flexDirection: 'column', gap: 8 }}>
+    <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold' }}>可复现设计</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>
+      splits/train.csv、val.csv、test.csv 含 image / label / group_id / split 字段。测试清单只从 sample_submission 生成，label 留空。6 次训练日志记录的划分哈希完全一致，证明无泄漏。
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 594, left: 60, width: 1160, height: 48, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：先去重隔离、再分组分层，是长尾小样本任务得到可信验证集的关键</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 10, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 10, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>06 / 20</Text>
+</Slide>

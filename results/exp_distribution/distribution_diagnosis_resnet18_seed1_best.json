@@ -1,0 +1,22 @@
+{
+  "checkpoint": "ckpt/resnet18_seed1_best.pt",
+  "arch": "resnet18",
+  "seed": 1,
+  "val_total": 486,
+  "val_class_min": 1,
+  "val_class_max": 6,
+  "val_class_median": 2,
+  "timestamp": "2026-12-20T16:38:01+08:00",
+  "longtail_val": {
+    "acc": 0.5452674627304077,
+    "macro_f1": 0.3695289383818796,
+    "n": 486
+  },
+  "balanced_val": {
+    "acc": 0.4099999964237213,
+    "macro_f1": 0.3151785714285714,
+    "n": 200
+  },
+  "delta_acc": -0.1352674663066864,
+  "delta_macro_f1": -0.05435036695330819
+}

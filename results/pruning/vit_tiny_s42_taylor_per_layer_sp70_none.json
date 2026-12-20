@@ -1,0 +1,26 @@
+{
+  "arch": "vit_tiny",
+  "seed": 42,
+  "dense_ckpt": "ckpt/vit_tiny_seed42_best.pt",
+  "metric": "taylor",
+  "allocation": "per_layer",
+  "sparsity_target": 0.7,
+  "sparsity_actual": 0.699992,
+  "recovery": "none",
+  "n_prunable": 1954944,
+  "dense_val": {
+    "acc": 0.6893004179000854,
+    "macro_f1": 0.5462603785103785
+  },
+  "oneshot_val": {
+    "acc": 0.06378600746393204,
+    "macro_f1": 0.02896274057555134
+  },
+  "split_hashes": {
+    "train.csv": "2cf7c27fe1992f38a0114f8f67dc86d7e6466b8b1ccdfd1a754b226338efef62",
+    "val.csv": "a1eb4e269f3ae929a87cb02df84da2bddaa5b6181ebb070ce80c2063bf902eaa",
+    "test.csv": "c3bbb39de174e956fe34f2c7ab7b13b306d861980cf28a7e0a516cf6a5828d2e"
+  },
+  "timestamp": "2026-12-20T16:58:14+08:00",
+  "recovered_val": null
+}

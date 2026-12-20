@@ -1,0 +1,30 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', padding: 0 }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 56, background: '#1E4FA8' }} />
+  <Text style={{ position: 'absolute', top: 14, left: 60, fontSize: 16, color: '#FFFFFF' }}>03 · 分类模型与实验（30 分）</Text>
+  <Text style={{ position: 'absolute', top: 72, left: 60, fontSize: 34, color: '#1E4FA8', fontWeight: 'bold' }}>双架构迁移学习与训练流程</Text>
+  <Box style={{ position: 'absolute', top: 122, left: 60, width: 1160, height: 2, background: '#1E4FA8' }} />
+
+  <Box style={{ position: 'absolute', top: 148, left: 60, width: 1160, flexDirection: 'row', gap: 20 }}>
+    <Box style={{ flex: 1, height: 230, background: '#FFFFFF', border: '2px solid #1E4FA8', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 23, color: '#1E4FA8', fontWeight: 'bold', marginBottom: 10 }}>ResNet18 · CNN</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>11.3M 参数。残差连接 + 卷积归纳偏置，小样本下训练稳定。第一版锚点基线，结构易解释。</Text>
+      <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', marginTop: 'auto' }}>Val 55.14% ± 0.62%</Text>
+    </Box>
+    <Box style={{ flex: 1, height: 230, background: '#FFFFFF', border: '2px solid #3D7BD9', borderRadius: 10, padding: 20, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 23, color: '#3D7BD9', fontWeight: 'bold', marginBottom: 10 }}>ViT-Tiny/16 · Transformer</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6 }}>5.6M 参数。Patch Embed + Transformer Encoder 全局建模。同划分同协议对比。</Text>
+      <Text style={{ fontSize: 20, color: '#3D7BD9', fontWeight: 'bold', marginTop: 'auto' }}>Val 68.04% ± 1.21%</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 400, left: 60, width: 1160, height: 172, background: '#F0F5FC', border: '1px solid #D6DCE5', borderRadius: 10, padding: 18, flexDirection: 'column', gap: 8 }}>
+    <Text style={{ fontSize: 20, color: '#1A2230', fontWeight: 'bold' }}>训练配置（两架构一致）</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568', lineHeight: 1.6 }}>ImageNet 通用预训练权重（禁用 CUB 专用模型）；224×224；水平翻转 + 颜色扰动 + 轻度旋转；AdamW，backbone 1e-4 / head 1e-3；warmup + cosine；3 种子 42/1/2；只按验证集 Accuracy 选 checkpoint。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 592, left: 60, width: 1160, height: 48, background: '#1E4FA8', borderRadius: 8, justifyContent: 'center', paddingLeft: 22 }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', fontWeight: 'bold' }}>结论：ViT 整体精度高 12.9pp，但过拟合更重；两架构结论均基于 3 种子</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 10, left: 60, fontSize: 12, color: '#6B7688' }}>AI 组</Text>
+  <Text style={{ position: 'absolute', bottom: 10, right: 60, fontSize: 13, color: '#1E4FA8', fontWeight: 'bold' }}>09 / 20</Text>
+</Slide>
