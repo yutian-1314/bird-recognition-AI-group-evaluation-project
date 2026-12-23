@@ -84,6 +84,24 @@ bash run_all.sh "D:/AI组最终考核" --with-test-labels
 流程：数据审计 → 清洗划分 → 双架构 × 3 seeds 训练 → 汇总 → 最终评估。
 `--with-test-labels` 只在所有模型选择冻结后启用。
 
+> 注意：一键脚本默认训练 ResNet18 三种子；**最终提交模型为 ViT-Tiny seed 42**（验证集 68.93%，测试集 52.00%）。复现最终测试请使用 `configs/baseline_vit_tiny.yaml --seed 42` 训练，或直接下载下方最佳权重核验。
+
+### 最佳模型权重
+
+最终最佳权重 `vit_tiny_seed42_best.pt`（64 MB）已发布在 [Releases](https://github.com/yutian-1314/bird-recognition-AI-group-evaluation-project/releases/tag/v1.0-best-model)，下载地址：
+
+```
+https://github.com/yutian-1314/bird-recognition-AI-group-evaluation-project/releases/download/v1.0-best-model/vit_tiny_seed42_best.pt
+```
+
+核验命令：
+
+```bash
+python -m src.final_eval --checkpoint vit_tiny_seed42_best.pt \
+  --data-root "D:/AI组最终考核" --splits-dir splits \
+  --config configs/baseline_vit_tiny.yaml --output-dir results --with-labels
+```
+
 ## 6. 关键结果
 
 ### 分类 Baseline（3 seeds）
@@ -139,6 +157,8 @@ python -m src.prune --data-root "D:/AI组最终考核" --splits-dir splits \
 ```
 
 ## 9. 答辩材料
+
+汇总实验报告见根目录 [`实验报告.md`](实验报告.md)。分模块报告见 `results/` 下 `data_audit.md`、`distribution_report.md`、`pruning_report.md`。
 
 `presentation/` 下含答辩 PPT 的逐页源文件（`slides/*.slide`）、设计说明（`DESIGN.md`）与高中生也能听懂的演讲稿（`演讲稿_高中生也能听懂.md`，严格按 PPT 第 1→20 页对应）。
 
